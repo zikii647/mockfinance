@@ -1,36 +1,38 @@
 # MockFinance
 
-A simple mock finance management application developed using Jetpack Compose.
-
-## Project Overview
-
-MockFinance is designed to demonstrate basic personal wallet application interfaces and features, including balance checking, transaction history, transfers, and top-ups. The project follows modern Android development best practices and is built entirely with Kotlin and Jetpack Compose.
+MockFinance is a modern mock financial management application built with Jetpack Compose. It showcases professional UI/UX design, real-time camera integration, and a comprehensive theme switching system, making it an excellent example of modern Android development practices.
 
 ## Key Features
 
-*   **Dashboard**: View current wallet balance and quickly navigate to transfer, top-up, and history pages.
-*   **Transfer**: Simulate transferring funds to a specified account, which automatically deducts the balance and records the transaction.
-*   **Top-up**: Simulate adding funds to the wallet.
-*   **Transaction History**: View a list of all historical transactions, including income (green) and expenses (red).
+*   **Smart Dashboard**: Real-time display of user balance, quick action shortcuts, and a summary of recent transactions.
+*   **Real-time QR Scanning**: Integrated with CameraX and Google ML Kit for authentic barcode scanning functionality using the device camera.
+*   **Dark/Light Mode**: One-tap toggle between Dark and Light themes in Profile settings with automatic UI element adjustment.
+*   **User Personalization**: Support for modifying usernames, simulating biometric login toggles, and a complete settings menu.
+*   **Financial Operations**: Includes simulated Transfer, Top-up, and Quick Pay features that dynamically update the account balance.
+*   **Wealth and Services**: Mock portfolio management (e.g., S&P 500, Bitcoin) and various financial service entry points.
+*   **Transaction History**: A detailed log of all transactions with color-coded indicators for income and expenses.
 
 ## Tech Stack
 
-*   **Kotlin**: Primary programming language.
-*   **Jetpack Compose**: Declarative UI framework.
-*   **Jetpack Navigation**: Handles in-app navigation between screens.
-*   **Material Design 3**: Follows the latest Android design guidelines.
+*   **UI Framework**: Jetpack Compose (Material 3)
+*   **Language**: Kotlin
+*   **Navigation**: Navigation Compose
+*   **Camera and Scanning**: CameraX + Google ML Kit Barcode Scanning
+*   **Architecture**: Single-Activity, Multi-Screen Compose Architecture
+*   **State Management**: Compose State Management (remember, mutableStateOf)
 
-## Project Structure
+## Functional Overview
 
-*   `MainActivity.kt`: Contains all page logic, routing configuration, and state management.
-*   `ui/theme/`: Contains Material 3 theme, color, and typography configurations.
+*   **Home**: Features a bank-card styled balance display and a horizontal scrollable list of quick actions.
+*   **Scan**: Activates the real camera with a scanning frame and dynamic UI overlays.
+*   **Profile**: Includes avatar display, a name editing dialog, and a theme toggle switch.
 
-## How to Run
+## Getting Started
 
-1.  Clone this project to your local machine.
-2.  Open it with Android Studio (Hedgehog or newer recommended).
-3.  Wait for Gradle sync to complete.
-4.  Run the `app` module on an emulator or a physical device.
+1.  Open the project using Android Studio (Ladybug or newer).
+2.  Ensure Android SDK 33+ is configured.
+3.  Click Sync Project with Gradle Files.
+4.  Run the app module on a physical device or emulator (Physical device recommended for testing the scanning feature).
 
 ## License
 
